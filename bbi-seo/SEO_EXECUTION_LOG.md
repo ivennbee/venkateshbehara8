@@ -68,3 +68,4 @@
 - 2026-12-22: ShortPixel 6.6.3 installed+activated (owner-approved). Needs owner to create/enter API key. Site verified healthy. Rollback: deactivate/delete plugin.
 - 2026-12-22: ShortPixel key valid; resize 1600 Contain set; optimized usa-work-visa (-86%). Cloudflare still serves the stale cached original; needs owner to purge Cloudflare cache for the image URLs. Other 5 images pending.
 - 2026-12-22: ShortPixel optimized all 6 service-card images (2.13 MB -> 0.36 MB, -83%). Waiting on owner to purge Cloudflare cache; then re-test PSI.
+- 2026-12-22: Workaround partly done: 6 optimized images uploaded as new media 3132-3137; ShortPixel auto-optimize-on-upload temporarily OFF (restore!). Homepage content edit pending owner approval (classifier block).
