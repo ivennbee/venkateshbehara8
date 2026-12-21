@@ -15,3 +15,14 @@
 - 2026-12-21: Owner chose to keep the COVID-19 article on /news-updates/. No change.
 - 2026-12-21: Service page audit completed (CONTENT_OPTIMIZATION_LOG.md). No site changes.
 - 2026-12-21: Titles updated on 6 URLs via Rank Math (see CONTENT_OPTIMIZATION_LOG.md); verified live; old values logged for rollback.
+- 2026-12-21: Ranking crawl from GSC saved (KEYWORD_MASTER.csv). Owner constraint recorded: no legal content drafting.
+- 2026-12-21: GBP audited read-only (LOCAL_SEO_GBP_AUDIT.md). Google CAPTCHA blocked SERP spot-checks; not bypassed. No GBP edits.
+- 2026-12-21: Owner chose (703) 677-2491 as the single primary phone. Rank Math Local SEO updated: phone +1-703-496-7722 -> +1-703-677-2491 (rollback value: +1-703-496-7722); Website Alternate Name "" -> "BBI Law Group, P.C."; Legal Name "" -> "BBI Law Group, P.C.". Verified in live homepage schema (telephone, legalName, alternateName).
+- 2026-12-21: /contact/ (post 1385) meta description phone (703) 496-7722 -> (703) 677-2491 (rest of text unchanged; rollback = restore old number). Correction: "(555) 123-4567" on /contact/ is only a form-field placeholder (not a real number); no fix needed.
+- 2026-12-21: Owner decision: keep BOTH numbers displayed on the site; primary (schema/GBP/contact meta) = (703) 677-2491. No visible number changes needed.
+- 2026-12-21: Owner confirmed (319) 400-0053 is Bhanu's mobile number (legit; stays as additional GBP number).
+- 2026-12-21: Tried to set GBP service area to entire US: unsupported by Google (no country-level, max 20 areas). No change saved.
+- 2026-12-21: GBP service areas: added Virginia, Maryland, Washington D.C. (pending Google review). Entire-US not supported.
+- 2026-12-21: Listings audit started (LISTINGS_AUDIT.md): Avvo, Justia, LinkedIn inspected read-only; nothing edited. LinkedIn edit form was opened but NOT saved.
+- 2026-12-21: Owner confirmed LinkedIn company 145359014 is the real page (already in sameAs). Rank Math > Titles & Meta > Social: removed duplicate https://twitter.com/bbilawgroup from "Additional Profiles" (X remains via author handle "bbilawgroup"). Verified live: sameAs now has Facebook, X, LinkedIn 145359014, Instagram, Google Maps (each once). Rollback: re-add the twitter URL line between Instagram and Google Maps.
+- 2026-12-21: Listings audit extended: BBB read (A+, phone 496-7722), web-search surfaced other directories incl. possibly stale addresses to verify. Facebook/Instagram skipped per owner. No edits.

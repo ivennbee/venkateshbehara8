@@ -8,3 +8,6 @@ Updated: 2026-12-21
 - Google Search Console: NOT connected
 - GA4: NOT connected
 - Prior SEO tickets: NOT provided
+
+## STANDING CONSTRAINT (owner, 2026-12-21)
+Do NOT draft, rewrite or recreate any legal content. Scope = SEO, AEO, GEO and ranking crawl only (metadata, structure, schema, internal links, technical, entity/citation work). No FAQ/body-copy legal text.

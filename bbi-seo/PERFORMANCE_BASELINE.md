@@ -30,3 +30,10 @@ bbi law group 52c/124i; bbilawgroup 17/26; bbi law 5/16; bbi law firm 5/14; bbl 
 - GA4 linked to Search Console 2026-12-21 (data appears in GA4 reports within ~48h).
 - smartlawhub.com referral should be added to unwanted-referrals list (changes tracking; validate first).
 - Need to confirm which of the 27 key events are real leads (form submits/calls).
+
+# Ranking crawl (GSC, 12/10-12/19/2026, top ~100 of 205 queries; see KEYWORD_MASTER.csv, cache/gsc_queries_20261219.tsv)
+- Branded (13 queries): 95 clicks / 264 impr, position 1.0-1.4. Already #1.
+- Commercial target queries found: "immigration lawyer in herndon va" 6.4 (5 impr), "immigration lawyer herndon va" 9.5 (4), "herndon immigration lawyer" 10.8 (4), "family preference visa lawyer" 11.0 (3), "immigration attorney" 1.0 (2 impr, noise). No impressions at all yet for: immigration attorney virginia, immigration lawyer virginia, green card attorney virginia, naturalization/deportation defense attorney virginia.
+- Informational visa queries (19): ~385 impr, 1 click: s5 visa, alien in transit, crewman, a and g visa holders, v visa, o visa/p visa (pos 28-40). Low commercial value.
+- Irrelevant (divorce lawyer, other firms): 51 impr, 0 clicks -> not practice areas; ignore.
+- Footprint note: "bbi law group reviews" 12 impr at 4.7 -> review/entity signals matter.
