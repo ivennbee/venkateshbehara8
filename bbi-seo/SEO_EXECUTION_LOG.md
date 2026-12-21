@@ -63,3 +63,4 @@
 - 2026-12-22: Breeze Browser Cache turned ON; static files max-age 1 year verified; pages 200. Rollback in PERFORMANCE_BASELINE.md.
 - 2026-12-22: Deferral attempt: Delay-JS not enabled (analytics risk; JS not the bottleneck). Combine CSS tried, no effect, reverted. Net Breeze changes remain: lazy load images, native lazy load, browser cache. Details in PERFORMANCE_BASELINE.md.
 - 2026-12-22: Researched image optimizer plugins (PERFORMANCE_BASELINE.md); recommend EWWW; nothing installed.
+- 2026-12-22: Owner approved download; backed up the 6 homepage service-card originals (2.0 MB, all 2560 px wide) to bbi-seo/backups/images-20261222/ (images git-ignored, MANIFEST.md committed). No plugin installed yet; install/activate EWWW still needs approval.
