@@ -8,3 +8,9 @@ GSC: 44 indexed, 8 not indexed (4 reasons).
 | Not found 404 (1) | /index.html | 301 -> /index/ -> 404. Redirect chain ends in a 404 (WordPress guesses /index/). Real pages are fine | Add 301 /index.html -> / (Rank Math Redirections). NEEDS APPROVAL |
 Conclusion: none of the 8 are real content pages; all 44 pages that matter are indexed. Only fix worth doing: /index.html redirect.
 Other checks: robots.txt allows Googlebot and AI crawlers; sitemap_index.xml lists post, page, jobs, services, service-categories sitemaps.
+
+## Fix applied 2026-12-21 (owner-approved): /index.html 404 chain
+Cause: pre-existing Rank Math regex rule `^(.*)\.html$` -> `https://www.ilindralawgroup.net/$1/` (17k+ hits, left untouched) sends /index.html to /index/, which was a 404.
+Fix: new Rank Math redirection (id 3) source `index` (Exact) -> https://www.ilindralawgroup.net/ , 301, active. (First saved as `index.html`, which never fired because the regex rule matches first; edited to `index`.)
+Verified live: /index.html -> /index/ -> / (200); /index/ and /index -> / (200); homepage 200; /crewmen-d-visa.html still -> /crewmen-d-visa/ (200).
+Rollback: Rank Math > Redirections > trash the `index` rule.

@@ -32,3 +32,12 @@
 - Observation (not changed): schema "name" uses each page's existing post title, some all-caps with typos ("OFFICALS", "BUSSINESS", "ALIEN IN TRANSIT"). Fixing titles is a text edit; needs owner OK.
 - 2026-12-21: Fixed typography/typos in 19 service page post titles (details + old values in CONTENT_OPTIMIZATION_LOG.md). Rollback: restore old title via Services > Quick Edit.
 - 2026-12-21: Non-indexed pages audit (INDEXING_AUDIT.md): 5 feeds, 1 intentional noindex author archive, 1 correct 301, 1 /index.html -> /index/ -> 404 chain. No changes made; proposed redirect /index.html -> / pending approval.
+- 2026-12-21: Added Rank Math 301 redirect source 'index' -> homepage (fixes /index.html -> /index/ -> 404 chain). Verified live. Rollback: trash rule in Rank Math > Redirections. Existing .html regex rule untouched.
+
+## 2026-12-21 - Agent 7 (Bhanu personal entity) - see AGENT7_BHANU_ENTITY_LOG.md
+- CREATED WP page ID 3128 "Bhanu B. Ilindra" (slug bhanu-b-ilindra), status DRAFT (not public), featured image media 3042 (existing authentic headshot, 220x220). Facts only from /about/ + firm address/primary phone. Rollback: trash page 3128.
+- Rank Math on 3128: title/description set (new page, no old values). Person schema (schema-9827): name, alternateName, jobTitle Attorney, url, image, worksFor #organization, alumniOf University of Iowa, memberOf AILA. Verified in draft preview HTML (Person node linked to WebPage; 1 H1). Rollback: delete schema in Rank Math or trash page.
+- Mishap (draft only): Rank Math free does not support custom JSON-LD; first try emitted a malformed {"@type":"JsonLD"} node on the draft. Overwritten with Person; verified gone.
+- NOT published: NY admission not registry-verified (registry returned 403), owner confirmation pending. No change to /about/, sitemap, Organization schema, sameAs.
+- Owner-supplied personal LinkedIn URL (/in/bhanu-b-ilindra-5a20618) returns 404 in the owner's logged-in session; a candidate profile /in/bhanu-ilindra-6a407aab/ exists but is unconfirmed (empty headline). Both read-only; nothing edited.
+- Created KNOWLEDGE_PANEL_TRACKER.md.
