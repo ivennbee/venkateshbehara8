@@ -130,3 +130,10 @@ Homepage markup audit (class usage in the rendered body) found zero use of: awsm
 Prepared snippet (typed into Code Snippets > Add New, NOT saved/activated), title "BBI - unload unused plugin/theme CSS on homepage", PHP, run everywhere:
 add_action('wp_enqueue_scripts', function () { if (!is_front_page()) { return; } $unused = array('awsm-jobs-general','awsm-jobs-style','venobox','magnific-popup','nice-select','slick','owl-carousel','flaticon'); foreach ($unused as $handle) { wp_dequeue_style($handle); } }, 9999);
 Plan after approval: activate, purge Breeze, confirm 30 stylesheets on / (38 before) and other pages untouched, compare the homepage against the earlier before screenshot, re-run PSI. Rollback: deactivate the snippet.
+
+## Unused-CSS unload ACTIVATED - 2026-12-22 (owner: "Approve CSS snippet")
+- Snippet 10 "BBI - unload unused plugin/theme CSS on homepage" (PHP, wp_enqueue_scripts prio 9999, is_front_page only) wp_dequeue_style on: awsm-jobs-general, awsm-jobs-style, venobox, magnific-popup, nice-select, slick, owl-carousel, flaticon. Created + activated, Breeze Purge All run.
+- VERIFIED: homepage stylesheets 38 -> 30 (none of the 8 handles present); /about/ 31, /family-sponsored-visas/ 30, /jobs/ 26, /contact/ 32, /careers/ 30, /bhanu-b-ilindra/ 26 - all still carry the 8 handles (unchanged), all HTTP 200, 1 H1 each. Visual check of homepage (hero, attorney cards, service cards, nonimmigrant section): layout intact; faded parts were scroll-reveal animations mid-fade.
+- PSI mobile homepage (note: includes the new holiday popup, added after the previous 71): run 1 perf 57 / TBT 510 ms (noise spike); run 2 perf 72, FCP 2.7 s, LCP 5.6 s, TBT 80 ms, CLS 0.002, SI 4.9 s. Net vs 71/5.9 s: LCP -0.3 s, perf +1. PSI run-to-run variance is large (TBT 20-510 ms observed).
+- Cumulative since baseline (homepage mobile lab): perf 66 -> ~72, LCP 11.4 s -> ~5.6 s. Still rated poor on LCP (<= 2.5 s target): remaining ~1.5 s render-blocking CSS (30 stylesheets incl. bootstrap 201 KB, visapass-core 171 KB, Font Awesome 169 KB) is theme-level; further cuts need a critical-CSS approach (risky, not attempted).
+- Rollback: deactivate snippet 10.
