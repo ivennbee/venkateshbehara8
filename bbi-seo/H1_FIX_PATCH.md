@@ -28,3 +28,7 @@ add_action('template_redirect', function () {
 });
 ```
 Status: ACTIVE since 2026-12-21 (snippet id 5). Verified 1 H1 on all 5 URLs.
+
+## Update 2026-12-22 - job page H1 (owner-approved "Fix job page H1")
+Single job pages (CPT awsm_job_openings) had 2 H1s: theme banner `<h1 class="pb-100">` + plugin `<h1 class="entry-title awsm-jobs-single-title">`. Snippet 5 extended: on is_singular('awsm_job_openings') the FIRST `<h1 class="pb-100">` becomes `<h2 class="pb-100">`; the plugin's job title stays the single H1. All other pages still use the original rule (demote h1.page-title). Previous code (rollback) was the original single-line snippet: `template_redirect` + ob_start + if '<h1 class="pb-100"' present, preg_replace '#<h1(\s[^>]*\bclass="[^"]*\bpage-title\b[^"]*"[^>]*)>(.*?)</h1>#is' -> '<h2$1>$2</h2>'.
+Verified live: job page = 1 H1 ("Market Research Analyst (Multiple Positions)"), JobPosting schema untouched; /jobs/, /ourservices/, /newsroom/, /news-updates/, both category pages, home, about, contact, careers, a service page and the attorney page all still exactly 1 H1.
