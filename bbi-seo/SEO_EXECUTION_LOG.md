@@ -70,3 +70,4 @@
 - 2026-12-22: ShortPixel optimized all 6 service-card images (2.13 MB -> 0.36 MB, -83%). Waiting on owner to purge Cloudflare cache; then re-test PSI.
 - 2026-12-22: Workaround partly done: 6 optimized images uploaded as new media 3132-3137; ShortPixel auto-optimize-on-upload temporarily OFF (restore!). Homepage content edit pending owner approval (classifier block).
 - 2026-12-22: Homepage content swap done (not the real source); ShortPixel upload-optimize restored. Real source = 7 service posts' featured images; swap awaiting approval (classifier).
+- 2026-12-22: 7 service featured images swapped to optimized files; homepage verified. PSI mobile still 70 / LCP 6.2 s because LCP = hero slide background image loaded by JS. Next: hero image preload/optimize.
