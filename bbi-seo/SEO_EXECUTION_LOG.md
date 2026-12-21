@@ -62,3 +62,4 @@
 - 2026-12-22: Breeze: enabled Lazy Load Images + native lazy load (rollback in PERFORMANCE_BASELINE.md). Homepage mobile perf 66->70, LCP 11.4s->6.3s. Still poor.
 - 2026-12-22: Breeze Browser Cache turned ON; static files max-age 1 year verified; pages 200. Rollback in PERFORMANCE_BASELINE.md.
 - 2026-12-22: Deferral attempt: Delay-JS not enabled (analytics risk; JS not the bottleneck). Combine CSS tried, no effect, reverted. Net Breeze changes remain: lazy load images, native lazy load, browser cache. Details in PERFORMANCE_BASELINE.md.
+- 2026-12-22: Researched image optimizer plugins (PERFORMANCE_BASELINE.md); recommend EWWW; nothing installed.
