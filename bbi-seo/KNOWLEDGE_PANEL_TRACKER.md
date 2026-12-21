@@ -17,3 +17,9 @@ Google alone decides whether a Knowledge Panel appears. This tracks eligibility 
 | Date | Name indexed | Bio page indexed | BBI association | Profiles consistent | Panel | AI mentions | Notes |
 |---|---|---|---|---|---|---|---|
 | 2026-12-21 | no | n/a (draft) | unknown | no | not observed | untested | baseline |
+
+## Update 2026-12-22
+- Attorney page published: https://www.ilindralawgroup.net/bhanu-b-ilindra/ (live, indexable, Person schema, linked from /about/, now in page-sitemap.xml).
+- Person.sameAs: LinkedIn https://www.linkedin.com/in/bhanu-b-ilindra-5a20618 (owner-approved, NOT yet verified as publicly reachable).
+- Owner-confirmed fact: Bhanu is the FOUNDER of BBI Law Group, P.C. (not yet shown on the page / Organization schema).
+- Still open: >=1200px headshot, NY registry verification, third-party profile updates (Avvo, AILA, Justia, Martindale, about.me), GSC "Request indexing".
