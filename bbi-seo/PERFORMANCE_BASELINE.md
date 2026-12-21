@@ -84,3 +84,9 @@ Next (after the owner adds the key): configure resize-to-max-width (suggest 1200
 - FINDING: the public URL still serves the OLD 2560 px file (265,793 bytes) because Cloudflare has it cached (cf-cache-status HIT, age ~135 days, max-age 1 year). A cache-busting query string returns the new file. So visitors will not see the gain until Cloudflare's cache is purged for that URL. I have no Cloudflare access (and do not change hosting/CDN settings).
 - The other five service-card images (attachments 2053-2057) are NOT optimized yet.
 - Rollback for image 2058: Media Library > usa-work-visa > ShortPixel "Restore original" (or re-upload backup file).
+
+## All six homepage service-card images optimized - 2026-12-22 (owner: "Optimize the five")
+ShortPixel Lossy, resize to max 1600 (Contain), triggered ONLY for attachments 2053-2057 (+ 2058 earlier). Origin files (checked with cache-busting query):
+usa-family-visa 507,132 -> 84,976 B | fiancee 430,256 -> 64,977 | law-enforcement 365,487 -> 72,246 | naturalization 299,620 -> 56,092 | work-visa 265,793 -> 41,086 | education 258,055 -> 44,711. TOTAL 2,126,343 -> 364,088 B (-83%). All now ~1600x1067. Visual spot-check of the family image: clean. Reports: -81% to -86% each, +9 thumbnails each. Pages /, /family-sponsored-visas/, /bhanu-b-ilindra/ still HTTP 200.
+STILL PENDING: Cloudflare edge cache serves the old originals (cf-cache-status HIT) until the owner purges Cloudflare for these six URLs (/wp-content/uploads/2022/10/usa-*-scaled.jpg) - then re-test PageSpeed (expect LCP well below 6.3 s).
+Rollback: Media Library > each image > ShortPixel "Restore original", or re-upload from backups/images-20261222/.
