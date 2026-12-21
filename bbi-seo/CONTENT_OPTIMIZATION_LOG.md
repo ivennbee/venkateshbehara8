@@ -30,3 +30,29 @@ F. New pages (removal defense, asylum, appeals) – needs owner confirmation the
 Rollback: re-set rank_math_title to the old value (Rank Math snippet editor) .
 Not changed: /news-updates/ - it is a post titled "USCIS Extends COVID-19 Flexibilities (January 2023) | BBI Law Group" (67 chars); owner chose to keep the article, so left as is. /newsroom/ title 42 chars OK.
 Note: the V-visa new title is shorter but less specific than the old one ("Spouses & Children" removed); revisit if CTR data says so.
+
+## 2026-12-21 Service page title typography fix (owner-approved; spelling/case/punctuation only, no wording or legal changes)
+Changed via WP quick edit (post_title only; slugs, status, categories, SEO titles/descriptions unchanged). Old -> new:
+| ID | Old | New |
+|---|---|---|
+| 2435 | A VISA (FOREIGN GOVERNMENT OFFICALS) | A Visa (Foreign Government Officials) |
+| 2442 | B VISA (VISITOR VISAS FOR BUSSINESS & PLEASURE) | B Visa (Visitor Visas for Business & Pleasure) |
+| 2455 | C VISA ALIEN IN TRANSIT | C Visa: Alien in Transit |
+| 2460 | D VISA CREWMEN | D Visa: Crewmen |
+| 2466 | E VISA TRADERS INVESTORS | E Visa: Traders and Investors |
+| 2473 | G VISA | G Visa |
+| 2480 | H VISA TEMPORARY ALIEN WORKERS | H Visa: Temporary Alien Workers |
+| 2487 | I VISA FOREIGN MEDIA REPRESENTATIVE | I Visa: Foreign Media Representative |
+| 2494 | L VISA INTRA COMPANY WORKERS | L Visa: Intra-Company Workers |
+| 2500 | O VISA | O Visa |
+| 2506 | P VISA | P Visa |
+| 2513 | Q VISA INTERNATIONAL CULTURAL EXCHANGE VISA | Q Visa: International Cultural Exchange |
+| 2520 | R VISA RELIGIOUS WORKER | R Visa: Religious Worker |
+| 2527 | TN VISA – MEXICAN AND CANADIAN NAFTA PROFESSIONAL WORKER | TN Visa – Mexican and Canadian NAFTA Professional Worker |
+| 2532 | F VISA (STUDENTS ACADEMIC) | F Visa (Academic Students) |
+| 2537 | M VISA (STUDENTS VOCATIONAL & LANGUAGE) | M Visa (Vocational & Language Students) |
+| 2544 | J VISA (EXCHANGE VISITORS) | J Visa (Exchange Visitors) |
+| 2551 | K VISA (FIANCEE OF US CITIZEN AND SPOUSE OF US CITIZEN OUTSIDE THE UNITED STATES) | K Visa (Fiancée of U.S. Citizen and Spouse of U.S. Citizen Outside the United States) |
+| 2558 | V VISA (SECOND PREFERENCE BENEFICIARIES) | V Visa (Second Preference Beneficiaries) |
+Verified live: all 19 URLs 200, H1 and Service schema name show new title. First 8 titles (family, employment, naturalization, immigrant, labor, learning, life, law enforcement, nonimmigrant) already fine, untouched.
+Not changed (needs owner/attorney review): the TN page still says "NAFTA" and H visa wording ("Temporary Alien Workers") is legacy terminology; these are content/legal wording, outside SEO-only scope.
