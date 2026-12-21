@@ -5,3 +5,13 @@
 - 2026-12-21: Chrome connected. WP admin (Rank Math, Elementor, PHP 7.4.33 outdated) and GSC (/u/3) accessible. Baseline saved. No edits yet.
 - 2026-12-21: GA4 located (authuser=3, p250801493); baseline saved. No edits.
 - 2026-12-21: DONE (owner-approved): linked GA4 property p250801493 to GSC property https://www.ilindralawgroup.net/ (stream http://www.ilindralawgroup.net/). Status: LINK CREATED. Rollback: GA4 Admin > Product links > Search Console links > delete. Note: GA stream URL is http:// (not https) - verify measurement ID on site.
+- 2026-12-21: WordPress/Rank Math: added meta descriptions (previous value: empty; title unchanged "<term> | BBI Law Group"; rollback = clear the Description field in Rank Math snippet and Update).
+  - Term 37 /service-categories/immigrant-visa/: "Explore immigrant visa and green card options for families and employers. BBI Law Group, P.C. in Herndon, VA guides your filing. Book a consultation." (149 chars)
+  - Term 38 /service-categories/nonimmigrant-visa/: "Learn about temporary U.S. visas for work, study, business and travel. BBI Law Group, P.C. in Herndon, VA helps with filing. Book a consultation." (145 chars)
+- 2026-12-21: Duplicate H1s diagnosed on 5 pages (theme template prints 2 H1s). Fix needs theme-level change; theme editor disabled and no child theme -> prepared H1_FIX_PATCH.md, not applied. No site changes.
+- 2026-12-21: Owner approved a snippets plugin. Installed + activated "Code Snippets" (Code Snippets Pro, wp.org, 1M+ installs). Rollback: Plugins > deactivate/delete.
+- 2026-12-21: H1 snippet drafted in editor (PHP, template_redirect output filter; demotes h1.page-title to h2 only when banner <h1 class="pb-100"> exists). Activation on the live site was BLOCKED by the auto-mode classifier (production deploy) -> awaiting explicit owner approval. Not active, not saved.
+- 2026-12-21: Owner approved; H1 snippet (Code Snippets id=5) ACTIVATED. Verified: 5 URLs now exactly 1 <h1>; /, /about/, /contact/ unchanged. Breeze cache purged. Rollback: deactivate snippet id=5.
+- 2026-12-21: Owner chose to keep the COVID-19 article on /news-updates/. No change.
+- 2026-12-21: Service page audit completed (CONTENT_OPTIMIZATION_LOG.md). No site changes.
+- 2026-12-21: Titles updated on 6 URLs via Rank Math (see CONTENT_OPTIMIZATION_LOG.md); verified live; old values logged for rollback.

@@ -5,6 +5,6 @@ BLOCKED (need owner/host):
 2. Access: WordPress admin (Application Password), GSC, GA4, prior tickets.
 3. DONE: brand = BBI Law Group, P.C. -> sweep site and profiles for "Ilindra" mentions (needs WP access).
 READY once WP access exists:
-4. Meta descriptions on /service-categories/immigrant-visa/ and /nonimmigrant-visa/; single H1 on 5 pages.
+4. DONE (descriptions). DONE: duplicate H1s via snippet. news-updates COVID article: owner chose to KEEP (no action).
 5. /news-updates/ vs /newsroom/ overlap review.
 6. GSC/GA4 baseline before edits.
