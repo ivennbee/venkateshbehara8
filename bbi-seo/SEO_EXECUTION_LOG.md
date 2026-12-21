@@ -65,3 +65,4 @@
 - 2026-12-22: Researched image optimizer plugins (PERFORMANCE_BASELINE.md); recommend EWWW; nothing installed.
 - 2026-12-22: Owner approved download; backed up the 6 homepage service-card originals (2.0 MB, all 2560 px wide) to bbi-seo/backups/images-20261222/ (images git-ignored, MANIFEST.md committed). No plugin installed yet; install/activate EWWW still needs approval.
 - 2026-12-22: EWWW install blocked (needs WP>=6.8, site is 6.7.12). Nothing installed. Options A-D in PERFORMANCE_BASELINE.md. Corrected note: WP is 6.7.12, not 7.1.
+- 2026-12-22: ShortPixel 6.6.3 installed+activated (owner-approved). Needs owner to create/enter API key. Site verified healthy. Rollback: deactivate/delete plugin.
