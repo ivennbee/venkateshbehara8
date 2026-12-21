@@ -117,3 +117,10 @@ NOT yet done (blocked by the auto-mode classifier, awaiting explicit owner appro
 - PSI mobile homepage: Performance 71 (was 70), FCP 3.0 s, LCP 5.7 s (was 6.2 s), TBT 110 ms, CLS 0.002, SI 4.2 s.
 - Cumulative since baseline (mobile lab, homepage): LCP 11.4 s -> 5.7 s, perf 66 -> 71. Still POOR on LCP (target <= 2.5 s). Remaining causes: first hero image is applied by JS (late discovery) + ~1.7 s render-blocking CSS from 38 stylesheets + 143 KiB unused CSS.
 - NEXT: preload the first hero image (small code snippet, owner approval needed) and/or reduce render-blocking CSS (risky).
+
+## Hero preload snippet - 2026-12-22 (owner: "Add preload snippet")
+- Created + activated Code Snippets snippet id 8 "BBI - preload first hero image (homepage)", PHP, run everywhere, priority 1 on wp_head: on is_front_page() only, prints `<link rel="preload" as="image" href=".../uploads/2026/12/bbi-law-immigration-liberty-1600.jpg" fetchpriority="high">`. (First attempt aborted at the "no title" prompt; title then typed and saved.)
+- Verified live: tag present exactly once on the homepage, 0 on /about/, /family-sponsored-visas/, /bhanu-b-ilindra/, /jobs/; all HTTP 200, 1 H1, no PHP errors, JSON-LD counts unchanged.
+- RESULT (PSI mobile homepage, single run, noisy +/-0.5 s): Performance 71 (same), FCP 3.2 s, LCP 5.9 s (was 5.7 s), TBT 20 ms, CLS 0.002, SI 3.9 s. NO measurable LCP gain: the hero image is no longer the bottleneck; LCP is bounded by the render-blocking CSS (38 stylesheets, ~1.7 s) and late JS initialisation of the slider.
+- Rollback / removal: Snippets > deactivate or trash snippet 8 (harmless to leave on; it just adds one hint tag).
+- Remaining lever with real upside: reduce render-blocking CSS (143 KiB unused; 38 files). Risky (Breeze Combine CSS had no effect earlier; per-plugin dequeuing or critical-CSS tooling would be needed).

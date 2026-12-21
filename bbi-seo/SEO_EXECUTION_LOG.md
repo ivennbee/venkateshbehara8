@@ -72,3 +72,4 @@
 - 2026-12-22: Homepage content swap done (not the real source); ShortPixel upload-optimize restored. Real source = 7 service posts' featured images; swap awaiting approval (classifier).
 - 2026-12-22: 7 service featured images swapped to optimized files; homepage verified. PSI mobile still 70 / LCP 6.2 s because LCP = hero slide background image loaded by JS. Next: hero image preload/optimize.
 - 2026-12-22: Hero slider images optimized + swapped (media 3139-3141, Elementor data on page 2039). Homepage mobile LCP 6.2->5.7 s, perf 71. Rollback in PERFORMANCE_BASELINE.md.
+- 2026-12-22: Snippet 8 (hero preload) live on homepage only; no measurable LCP gain (5.9 s, perf 71). Remaining bottleneck = render-blocking CSS.
