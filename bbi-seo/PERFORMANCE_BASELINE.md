@@ -37,3 +37,11 @@ bbi law group 52c/124i; bbilawgroup 17/26; bbi law 5/16; bbi law firm 5/14; bbl 
 - Informational visa queries (19): ~385 impr, 1 click: s5 visa, alien in transit, crewman, a and g visa holders, v visa, o visa/p visa (pos 28-40). Low commercial value.
 - Irrelevant (divorce lawyer, other firms): 51 impr, 0 clicks -> not practice areas; ignore.
 - Footprint note: "bbi law group reviews" 12 impr at 4.7 -> review/entity signals matter.
+
+## Core Web Vitals / speed check - 2026-12-22 (read-only; nothing changed)
+- GSC Core Web Vitals (real visitors): DESKTOP 27 good URLs, 0 need improvement, 0 poor. MOBILE: not enough Chrome usage data in the last 90 days (low traffic), so no field verdict.
+- PageSpeed Insights lab test, homepage, MOBILE (emulated Moto G Power, slow 4G, Lighthouse 13.8): Performance 66, Accessibility 87, Best Practices 96, SEO 92. FCP 2.7 s, LCP 11.4 s (POOR; target <= 2.5 s), TBT 110 ms (good), CLS 0.002 (good), Speed Index 5.3 s.
+- PSI findings: render-blocking requests est. 1,530 ms savings; improve image delivery est. 1,945 KiB; reduce unused CSS 143 KiB; font-display 140 ms; legacy JS 15 KiB; image elements lack explicit width/height.
+- Homepage image audit (curl): 14 <img>, six service-card JPEGs 252-495 KB each (~2.1 MB total: usa-family-visa 495 KB, fiancee 420, law-enforcement 357, naturalization 293, work-visa 260, education 252), all loading="eager", no srcset, no WebP/AVIF anywhere, no <link rel=preload> for the hero. Attorney photos are lazy-loaded (CSS backgrounds).
+- Not tested: desktop lab score, service pages, attorney page (the free PSI API returned HTTP 429; no API key was used).
+- Candidate fixes (all need owner approval; production config): (1) Breeze: enable lazy-load for images/iframes and exclude only the true hero; enable minify/combine/defer JS and CSS carefully (test after each); (2) compress/resize the six service-card JPEGs (needs an image tool or a vetted optimizer plugin - do not install unverified plugins) and serve WebP; (3) add explicit width/height; (4) preload the real LCP element once identified (PSI's LCP element detail was not captured).
