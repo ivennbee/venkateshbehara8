@@ -60,3 +60,4 @@
 - 2026-12-22: Snippet 5 extended to fix double H1 on single job pages (details in H1_FIX_PATCH.md). Verified 13 URLs, 1 H1 each. Rollback: restore original snippet 5 code from H1_FIX_PATCH.md.
 - 2026-12-22: Core Web Vitals check (PERFORMANCE_BASELINE.md): desktop CWV good (27 URLs); mobile lab LCP 11.4 s POOR on homepage, perf 66; cause = ~2.1 MB of eager-loaded service-card JPEGs + render-blocking files. No changes made; fixes proposed, need approval.
 - 2026-12-22: Breeze: enabled Lazy Load Images + native lazy load (rollback in PERFORMANCE_BASELINE.md). Homepage mobile perf 66->70, LCP 11.4s->6.3s. Still poor.
+- 2026-12-22: Breeze Browser Cache turned ON; static files max-age 1 year verified; pages 200. Rollback in PERFORMANCE_BASELINE.md.
