@@ -25,3 +25,7 @@ Scope: wording of SEO titles and meta descriptions only (Rank Math fields). No p
 
 ## How to apply (needs owner approval)
 Set Rank Math title + description per page, then Breeze purge and re-fetch to verify. Rollback = restore the 'Current title' column (kept in this file) and the current descriptions listed in CONTENT_OPTIMIZATION_LOG.md. Measure CTR per page in GSC, 28 days before vs after, starting 3-4 weeks after applying.
+
+## APPLIED 2026-12-23 (owner: "Apply titles")
+Set rank_math_title on 8 posts (IDs: o 2500, A 2435, G 2473, C 2455, D 2460, V 2558, life 2373, P 2506) and rank_math_description on 5 (o, A, G, C, D) via Rank Math REST updateMeta; Breeze purged. VERIFIED live: <title> and og:title match the Proposed column on all 8; descriptions updated on the 5; 1 H1 each. Baseline for measuring: GSC 28-day window ending ~Dec 20 (see RANKING_TRACKER.md); compare CTR/position per page from about 2026-01-20 onward.
+ROLLBACK: re-send updateMeta with the "Current title" column values (and the old descriptions listed in CONTENT_OPTIMIZATION_LOG.md / this file's earlier table) or edit in Rank Math per page.
