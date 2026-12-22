@@ -85,3 +85,4 @@
 - 2026-12-23: Ranking snapshot recorded (RANKING_TRACKER.md): 168 clicks / 2.62K imp / avg pos 8.9; branded at #1; local commercial queries nearly invisible; no real change vs baseline yet. Next check 2026-12-30.
 - 2026-12-23: Title/meta drafts for 8 service pages (TITLE_DRAFTS.md), not applied; awaiting owner OK.
 - 2026-12-23: Applied 8 service-page titles (+5 descriptions) in Rank Math; verified live. See TITLE_DRAFTS.md for rollback.
+- 2026-12-23: Local review (LOCAL_REVIEW_2026-12-23.md): GBP healthy (0 Google updates); local query SERP dominated by directories; found schema data errors (longitude space, hasMap &amp;) + missing opening hours; fix proposed, awaiting OK.
