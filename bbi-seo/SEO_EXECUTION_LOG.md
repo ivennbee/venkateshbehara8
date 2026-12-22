@@ -82,3 +82,4 @@
 - Not changed (note): post featured image is /2023/01/0x0.jpg with empty alt; post articleSection "Uncategorized"; visible H1 "News Updates" is generic. Fixing those = editing the post (content-adjacent) - left for the owner.
 - 2026-12-23: GA4 referral spam review (GA4_SPAM_REVIEW.md): only serpcraft.online is spam (9 sessions, 0.7%); smartlawhub portal and iHire are legit. Proposed unwanted-referral exclusion for serpcraft.online awaiting owner OK. No GA settings changed.
 - 2026-12-23: GA4 unwanted referral serpcraft.online added + published (tag Version 2), verified in live gtag.js. Rollback in GA4_SPAM_REVIEW.md.
+- 2026-12-23: Ranking snapshot recorded (RANKING_TRACKER.md): 168 clicks / 2.62K imp / avg pos 8.9; branded at #1; local commercial queries nearly invisible; no real change vs baseline yet. Next check 2026-12-30.
