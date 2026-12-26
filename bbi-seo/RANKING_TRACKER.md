@@ -18,3 +18,17 @@ Changes shipped since baseline that SHOULD show up in GSC over 2-6 weeks: bio pa
 
 ## Re-check protocol
 Same screen weekly (next 2026-12-30): record totals + the rows above; compare against this file. Keep claims to what GSC shows.
+
+## Status check 2026-12-26 (GSC 28 days, last update 3 h ago; GA4 Nov 28-Dec 25)
+| Metric | 2026-12-21 baseline | 2026-12-26 |
+|---|---|---|
+| Clicks | 168 | 216 |
+| Impressions | 2,620 | ~3,600 |
+| Avg position | 8.9 | 9.5 (more impressions on weak terms; not a drop in brand) |
+- Brand: "bbi law group" 77 clicks / 189 imp @1.0; "bbilawgroup" 20/35 @1.0; "bhanu ilindra attorney" 5/10 @1.0; "sirui zhang attorney" 4/6 @1.2. All at #1.
+- Non-brand: ~1,117 impressions, 2 clicks. o visa 90 imp @15.7; a and g visa holders 61 @7.6; s5 visa 43 @9.0; alien in transit 43 @3.4; alien crewman visa 39 @4.3 (1 click); v visa 38 @10.1; p visa 13 @28.4.
+- Local: immigration lawyer herndon va 5 @8.8 / 5 @6.4; herndon immigration lawyer 10 @9.4. Still tiny.
+- Pages: /contact/ 490 imp, /about/ 523, /crewmen-d-visa/ 469, /aliens-transit-c-visa/ 418, /law-enforcement-visas/ 368 (3 clicks). CTR near 0 on visa pages. Retitled pages are too new (changes made 12/23) to judge; compare ~2027-01-20.
+- /bhanu-b-ilindra/: NOT in the Pages report (0 impressions).
+- GA4: 1,268 sessions; Organic Search 574, Direct 504, Referral 173, Social 9, AI Assistant 1; 69 key events; Organic key-event rate 3.66%.
+- Honest read: brand is won; non-brand and local #1 is not reached and is not guaranteed.

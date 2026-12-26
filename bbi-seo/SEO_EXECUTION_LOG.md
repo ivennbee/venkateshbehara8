@@ -87,3 +87,8 @@
 - 2026-12-23: Applied 8 service-page titles (+5 descriptions) in Rank Math; verified live. See TITLE_DRAFTS.md for rollback.
 - 2026-12-23: Local review (LOCAL_REVIEW_2026-12-23.md): GBP healthy (0 Google updates); local query SERP dominated by directories; found schema data errors (longitude space, hasMap &amp;) + missing opening hours; fix proposed, awaiting OK.
 - 2026-12-23: Snippet 13 live - schema longitude/hasMap fixed, opening hours added. Rollback: deactivate snippet 13.
+
+## 2026-12-26 status check
+- Read GSC performance/pages/indexing/sitemaps, GA4 acquisition, live health (all 200). No site changes.
+- Search Console actions: Request indexing for /bhanu-b-ilindra/; resubmitted sitemap_index.xml. Rollback: none needed (non-destructive).
+- Findings in RANKING_TRACKER.md and INDEXING_AUDIT.md.

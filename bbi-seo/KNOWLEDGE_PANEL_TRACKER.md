@@ -32,3 +32,6 @@ Live-site checks (all OK): /bhanu-b-ilindra/ HTTP 200, index/follow, title "Bhan
 Profile URLs: personal LinkedIn, company LinkedIn and about.me all return HTTP 200 to a logged-out fetch (LinkedIn often serves 200 to bots, so this is NOT proof the profile exists - owner to confirm in a private window).
 Other signals: Avvo shows "licensed in New York 21 yrs, no misconduct"; no Virginia bar status found in sources (do not claim VA admission on any profile until the owner verifies).
 Next actions: (1) GSC "Request indexing" for /bhanu-b-ilindra/ (owner login); (2) claim Avvo + fix Justia/about.me address and city (one consistent address: owner to decide Herndon vs Vienna); (3) >=1200px headshot; (4) re-check next week (2026-12-30).
+
+## 2026-12-26
+- Bio page not yet known to Google; indexing requested and sitemap resubmitted today. No Knowledge Panel claim can be made until it indexes and shows for the name query. Re-check 12/30.

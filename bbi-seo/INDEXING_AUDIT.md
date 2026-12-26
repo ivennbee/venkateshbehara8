@@ -14,3 +14,10 @@ Cause: pre-existing Rank Math regex rule `^(.*)\.html$` -> `https://www.ilindral
 Fix: new Rank Math redirection (id 3) source `index` (Exact) -> https://www.ilindralawgroup.net/ , 301, active. (First saved as `index.html`, which never fired because the regex rule matches first; edited to `index`.)
 Verified live: /index.html -> /index/ -> / (200); /index/ and /index -> / (200); homepage 200; /crewmen-d-visa.html still -> /crewmen-d-visa/ (200).
 Rollback: Rank Math > Redirections > trash the `index` rule.
+
+## Check 2026-12-26
+- Page indexing unchanged: 44 indexed, 8 not indexed (5 feed URLs crawled-not-indexed, 1 noindex author archive, 2 redirects). All expected; none are real content.
+- URL Inspection /bhanu-b-ilindra/: "URL is not on Google" (unknown to Google, no referring sitemap, never crawled). Live page is 200, robots index/follow, listed in page-sitemap.xml.
+- Cause: Google last read sitemap_index.xml on 2026-12-20, before the page existed (published 12/22).
+- ACTION TAKEN (owner-visible Search Console, reversible/no-op if repeated): Request indexing submitted for /bhanu-b-ilindra/ ("added to priority crawl queue"); sitemap_index.xml resubmitted (Submitted Dec 26).
+- Expect crawl in days; re-check on the 12/30 run.
