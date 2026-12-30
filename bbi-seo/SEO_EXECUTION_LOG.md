@@ -92,3 +92,4 @@
 - Read GSC performance/pages/indexing/sitemaps, GA4 acquisition, live health (all 200). No site changes.
 - Search Console actions: Request indexing for /bhanu-b-ilindra/; resubmitted sitemap_index.xml. Rollback: none needed (non-destructive).
 - Findings in RANKING_TRACKER.md and INDEXING_AUDIT.md.
+- 2026-12-30: Weekly ranking + Knowledge Panel re-check (read-only, no site changes). 251 clicks / ~4.3K imp, but GSC data starts Dec 10, so "28-day" totals are not like-for-like; clicks per day fell 15.3 -> 10.4 over Christmas. Bio page now in Google (28 imp, 2 clicks). No benefit from new titles yet. See RANKING_TRACKER.md.

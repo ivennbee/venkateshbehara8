@@ -32,3 +32,58 @@ Same screen weekly (next 2026-12-30): record totals + the rows above; compare ag
 - /bhanu-b-ilindra/: NOT in the Pages report (0 impressions).
 - GA4: 1,268 sessions; Organic Search 574, Direct 504, Referral 173, Social 9, AI Assistant 1; 69 key events; Organic key-event rate 3.66%.
 - Honest read: brand is won; non-brand and local #1 is not reached and is not guaranteed.
+
+## Weekly re-check 2026-12-30 (GSC, data through Dec 28; read-only)
+**CORRECTION - the "28-day" totals are not like-for-like.** The Days tab shows data for this property only from Dec 10. The 12/23 baseline therefore held 11 days (Dec 10-20: daily rows sum to 168 clicks), the 12/26 check 15 days, and today 19 days. Totals and query impressions rise simply because days are being added. The windows will not be full until data reaches about Jan 6. Use per-day figures or equal date ranges until then.
+
+| Metric | Baseline 12/23 (11 days) | 12/26 (15 days) | 12/30 (19 days) |
+|---|---|---|---|
+| Clicks | 168 | 216 | 251 |
+| Impressions | 2,620 | ~3,600 | ~4,300 |
+| CTR | 6.4% | - | 5.8% |
+| Avg position | 8.9 | 9.5 | 10.8 |
+
+Per day: Dec 10-20 = 15.3 clicks / 239 impressions; Dec 21-28 = 10.4 clicks / 210 impressions. Lowest day Dec 25 (4 clicks), back to 19 on Dec 28. The dip coincides with Christmas; cause not proven.
+
+### Key queries (cumulative windows, so compare POSITION, not impressions)
+| Query | Baseline imp @pos | 12/30 imp @pos | Clicks 12/30 | Position |
+|---|---|---|---|---|
+| bbi law group | - @1.0 | 209 @1.0 | 84 | same, #1 |
+| bbilawgroup | - @1.0 | 45 @1.0 | 27 | same, #1 |
+| bhanu ilindra attorney | - @1.0 | 15 @1.8 | 7 | slightly lower, tiny sample |
+| bhanu b ilindra | 2 @1.0 | 3 @1.0 | 1 | same |
+| sirui zhang attorney | - (brand group 1.0-1.4) | 6 @1.2 | 4 | same |
+| o visa | 86 @15.4 | 97 @16.8 | 0 | lower |
+| a and g visa holders | 48 @6.8 | 64 @7.7 | 0 | lower |
+| s5 visa (no page on site) | 41 @8.5 | 44 @9.3 | 0 | lower |
+| alien in transit | 32 @3.8 | 49 @3.4 | 0 | slightly better |
+| alien in transit visa | 23 @8.1 | 35 @6.2 | 0 | better |
+| alien crewman visa | 31 @4.0 | 50 @4.2 | 1 | flat |
+| v visa | 30 @10.1 | 40 @9.9 | 0 | flat |
+| life visa | 13 @8.2 | 15 @7.5 | 0 | slightly better |
+| p visa | 10 @28 | 15 @29.3 | 0 | flat/lower |
+| immigration lawyer herndon va | 4-5 @6.4-10.8 (local group) | 5 @8.8 | 0 | no new impressions since 12/26 |
+| immigration lawyer in herndon va | 4-5 @6.4-10.8 (local group) | 5 @6.4 | 0 | no new impressions since 12/26 |
+| herndon immigration lawyer | 4 @10.8 | 12 @10.1 | 0 | flat |
+
+### Retitled pages: equal Thu-Mon ranges before and after the 12/23 change
+Format: clicks / impressions @ position. All 8 new titles confirmed live today (HTTP 200).
+| Page | Dec 17-21 (before) | Dec 24-28 (after) | All data Dec 10-28 |
+|---|---|---|---|
+| /outstanding-worker-o-visa/ | 0 / 109 @15.7 | 0 / 78 @35.1 | 0 / 254 @24.6 |
+| /foreign-a-visas/ | 1 / 18 @2.4 | 0 / 2 @4.0 | 1 / 73 @3.1 |
+| /foreign-officials-g-visa/ | 0 / 47 @9.1 | 0 / 46 @8.8 | 0 / 315 @8.0 |
+| /aliens-transit-c-visa/ | 0 / 124 @6.2 | 0 / 111 @7.2 | 0 / 509 @6.1 |
+| /crewmen-d-visa/ | 0 / 152 @6.7 | 0 / 142 @7.8 | 1 / 579 @7.0 |
+| /life-spouse-children-v-visa/ | 0 / 28 @9.3 | 0 / 15 @11.4 | 0 / 96 @9.7 |
+| /life-visas/ | 0 / 40 @7.2 | 0 / 37 @17.9 | 0 / 120 @11.0 |
+| /athletes-p-visa/ | 0 / 12 @23.7 | 0 / 11 @31.8 | 0 / 51 @23.6 |
+| **Whole site** | 59 / 1.21K @9.4 | 41 / 912 @17.1 | 251 / 4.3K @10.8 |
+| /bhanu-b-ilindra/ (new page) | none | 2 / 28 @4.6 | 2 / 28 @4.6 |
+
+### Reading
+- New titles: NO benefit visible. Zero clicks on the 8 pages in Dec 24-28, and average position is weaker on 7 of 8. The whole site weakened over the same days (9.4 -> 17.1), over a holiday, so the titles cannot be singled out as the cause. We also do not know when Google recrawled each page.
+- Watch: O visa (15.7 -> 35.1) and LIFE visas (7.2 -> 17.9) fell the most. If still down on 2027-01-06, inspect their queries and consider the rollback in TITLE_DRAFTS.md. No change made now.
+- Real gain: the attorney bio page now appears in Google (it had 0 impressions on 12/26).
+- Local: still nearly invisible, no clicks.
+- Next check 2027-01-06, using equal date ranges. Title verdict about 2027-01-20.

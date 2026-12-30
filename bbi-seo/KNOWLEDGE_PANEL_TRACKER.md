@@ -35,3 +35,10 @@ Next actions: (1) GSC "Request indexing" for /bhanu-b-ilindra/ (owner login); (2
 
 ## 2026-12-26
 - Bio page not yet known to Google; indexing requested and sitemap resubmitted today. No Knowledge Panel claim can be made until it indexes and shows for the name query. Re-check 12/30.
+
+## Weekly check 2026-12-30 (GSC + WebSearch + direct fetch; NOT a Google SERP - Google blocks automation with a CAPTCHA, not attempted)
+| Date | Name indexed | Bio page indexed | BBI association | Profiles consistent | Panel | AI mentions | Notes |
+|---|---|---|---|---|---|---|---|
+| 2026-12-30 | YES in GSC ("bhanu b ilindra" 3 imp @1.0, 1 click; query rows do not say which page); official page still absent from WebSearch, where about.me, Avvo, Justia, SiliconIndia surface | YES - 28 impressions, 2 clicks, avg position 4.6 in Dec 24-28 (0 on 12/26) | YES on third parties (Justia, SiliconIndia "Founder", about.me, NAICS list) | NO: Justia 1037 Sterling Rd Herndon + Vienna; about.me Vienna; Avvo 12901 Worldgate Dr | not observed (owner to check logged-out) | untested | Page HTTP 200, follow/index, self-canonical, Person schema "Founder and Immigration Attorney", in page-sitemap.xml |
+- The "Request indexing" item is done (submitted 12/26) and the page now gets impressions; no need to repeat it.
+- Next check 2027-01-06.
