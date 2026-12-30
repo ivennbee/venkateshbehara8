@@ -1,0 +1,585 @@
+{
+ "https://www.ilindralawgroup.net/": {
+  "title": "Immigration Attorney in Herndon, VA | BBI Law Group",
+  "tl": 51,
+  "dl": 149,
+  "words": 1644,
+  "h2": 8,
+  "faq": true,
+  "types": [
+   "FAQPage",
+   "LegalService",
+   "Organization",
+   "Person",
+   "WebPage"
+  ],
+  "links": 58,
+  "ali": 0,
+  "imgs": 14,
+  "h2s": [
+   "Your Path to the U.S. Starts Here",
+   "H-1B, L-1 &amp; Employment Visas",
+   "Bring Your Family Together",
+   "IMMIGRANT VISA SERVICES",
+   "NONIMMIGRANT VISA SERVICES",
+   "What Clients Say About Us and Our Services",
+   "Frequently Asked Questions",
+   "Visa &amp; Immigration Updates"
+  ]
+ },
+ "https://www.ilindralawgroup.net/contact/": {
+  "title": "Contact Us | Immigration Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 62,
+  "dl": 132,
+  "words": 317,
+  "h2": 0,
+  "faq": true,
+  "types": [],
+  "links": 51,
+  "ali": 0,
+  "imgs": 2,
+  "h2s": []
+ },
+ "https://www.ilindralawgroup.net/careers/": {
+  "title": "Careers | BBI Law Group",
+  "tl": 23,
+  "dl": 84,
+  "words": 155,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 50,
+  "ali": 0,
+  "imgs": 2,
+  "h2s": [
+   "Market Research Analyst (Multiple Positions)"
+  ]
+ },
+ "https://www.ilindralawgroup.net/about/": {
+  "title": "About Us | Immigration Attorneys in Herndon, VA | BBI Law Group",
+  "tl": 63,
+  "dl": 119,
+  "words": 550,
+  "h2": 2,
+  "faq": true,
+  "types": [],
+  "links": 51,
+  "ali": 0,
+  "imgs": 2,
+  "h2s": [
+   "ABOUT BBI LAW GROUP",
+   "MR. BHANU B. ILINDRA"
+  ]
+ },
+ "https://www.ilindralawgroup.net/newsroom/": {
+  "title": "Immigration News & Updates | BBI Law Group",
+  "tl": 42,
+  "dl": 53,
+  "words": 228,
+  "h2": 1,
+  "faq": true,
+  "types": [
+   "LegalService"
+  ],
+  "links": 46,
+  "ali": 1,
+  "imgs": 3,
+  "h2s": [
+   "Newsroom"
+  ]
+ },
+ "https://www.ilindralawgroup.net/news-updates/": {
+  "title": "USCIS Extends COVID-19 Flexibilities (January 2023) | BBI Law Group",
+  "tl": 67,
+  "dl": 142,
+  "words": 498,
+  "h2": 2,
+  "faq": true,
+  "types": [
+   "LegalService",
+   "Organization",
+   "Person",
+   "WebPage"
+  ],
+  "links": 54,
+  "ali": 1,
+  "imgs": 4,
+  "h2s": [
+   "USCIS Extends COVID-19-related Flexibilities",
+   "Leave a Reply Cancel reply"
+  ]
+ },
+ "https://www.ilindralawgroup.net/ourservices/": {
+  "title": "U.S. Immigration Services | BBI Law Group",
+  "tl": 41,
+  "dl": 128,
+  "words": 882,
+  "h2": 2,
+  "faq": true,
+  "types": [
+   "LegalService"
+  ],
+  "links": 59,
+  "ali": 0,
+  "imgs": 12,
+  "h2s": [
+   "Archives: Services",
+   "Posts navigation"
+  ]
+ },
+ "https://www.ilindralawgroup.net/labor-visas/": {
+  "title": "Work Visa Lawyer (H-1B, L-1), Herndon VA | BBI Law Group",
+  "tl": 56,
+  "dl": 140,
+  "words": 580,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 63,
+  "ali": 0,
+  "imgs": 16,
+  "h2s": [
+   "LABOR -\u00a0VISIT OR WORK VISAS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/nonimmigrant-visas/": {
+  "title": "Nonimmigrant Visas: Visit, Work & Study | BBI Law Group",
+  "tl": 55,
+  "dl": 138,
+  "words": 604,
+  "h2": 4,
+  "faq": true,
+  "types": [],
+  "links": 51,
+  "ali": 0,
+  "imgs": 2,
+  "h2s": [
+   "LABOR - VISIT OR WORK VISAS",
+   "LEARNING - STUDENT VISAS",
+   "LIFE - FIANCEE OR SPOUSE VISAS",
+   "LAW ENFORCEMENT - WITNESS OR INFORMANTS VISAS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/employment-based-visas/": {
+  "title": "Employment-Based Green Card Lawyer, VA | BBI Law Group",
+  "tl": 54,
+  "dl": 140,
+  "words": 939,
+  "h2": 0,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": []
+ },
+ "https://www.ilindralawgroup.net/naturalization-immigration/": {
+  "title": "Citizenship & Naturalization Lawyer, VA | BBI Law Group",
+  "tl": 55,
+  "dl": 137,
+  "words": 649,
+  "h2": 2,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 5,
+  "h2s": [
+   "What is Naturalization?",
+   "How is Naturalization Different From Citizenship?"
+  ]
+ },
+ "https://www.ilindralawgroup.net/family-sponsored-visas/": {
+  "title": "Family Green Card Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 55,
+  "dl": 132,
+  "words": 1084,
+  "h2": 0,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": []
+ },
+ "https://www.ilindralawgroup.net/immigrant-visas/": {
+  "title": "Green Card Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 48,
+  "dl": 133,
+  "words": 697,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 50,
+  "ali": 0,
+  "imgs": 5,
+  "h2s": [
+   "LABOR - VISIT OR WORK VISAS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/learning-visas/": {
+  "title": "Student Visas: F-1, M-1 & J-1 | BBI Law Group",
+  "tl": 45,
+  "dl": 115,
+  "words": 314,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 52,
+  "ali": 0,
+  "imgs": 5,
+  "h2s": [
+   "LEARNING -\u00a0STUDENT VISAS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/life-visas/": {
+  "title": "K & V Visas for Fianc\u00e9(e)s and Spouses | BBI Law Group",
+  "tl": 54,
+  "dl": 132,
+  "words": 387,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 51,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "LIFE -\u00a0VISAS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/law-enforcement-visas/": {
+  "title": "S Visa for Witnesses & Informants | BBI Law Group",
+  "tl": 49,
+  "dl": 138,
+  "words": 830,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 49,
+  "ali": 0,
+  "imgs": 2,
+  "h2s": [
+   "LAW ENFORCEMENT -\u00a0WITNESS INFORMANTS VISAS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/life-spouse-children-v-visa/": {
+  "title": "V Visa: Spouses & Children of Green Card Holders | BBI Law Group",
+  "tl": 64,
+  "dl": 141,
+  "words": 729,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "V VISA  -\u00a0SECOND PREFERENCE BENEFICIARIES"
+  ]
+ },
+ "https://www.ilindralawgroup.net/life-fiancee-k-visa/": {
+  "title": "K-1 Fianc\u00e9 Visa Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 53,
+  "dl": 136,
+  "words": 829,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "K VISA  -\u00a0FIANCEE OF US CITIZEN AND SPOUSE OF US CITIZEN OUTSIDE THE UNITED STATES"
+  ]
+ },
+ "https://www.ilindralawgroup.net/student-j-visa/": {
+  "title": "J-1 Exchange Visitor Visa | BBI Law Group",
+  "tl": 41,
+  "dl": 131,
+  "words": 767,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "J VISA  -\u00a0EXCHANGE VISITORS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/student-m-visa/": {
+  "title": "M-1 Vocational Student Visa | BBI Law Group",
+  "tl": 43,
+  "dl": 136,
+  "words": 816,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "M VISA  -\u00a0STUDENTS VOCATIONAL &amp; LANGUAGE"
+  ]
+ },
+ "https://www.ilindralawgroup.net/student-f-visa/": {
+  "title": "F-1 Student Visa Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 54,
+  "dl": 131,
+  "words": 974,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "F VISA  -\u00a0STUDENTS ACADEMIC"
+  ]
+ },
+ "https://www.ilindralawgroup.net/nafta-worker-tn-visa/": {
+  "title": "TN Visa Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 45,
+  "dl": 121,
+  "words": 956,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "TN VISA  -\u00a0MEXICAN AND CANADIAN NAFTA PROFESSIONAL WORKER"
+  ]
+ },
+ "https://www.ilindralawgroup.net/religious-worker-r-visa/": {
+  "title": "R-1 Religious Worker Visa | BBI Law Group",
+  "tl": 41,
+  "dl": 133,
+  "words": 1336,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "R VISA  -\u00a0RELIGIOUS WORKERS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/cultural-exchange-q-visa/": {
+  "title": "Q-1 International Cultural Exchange Visa | BBI Law Group",
+  "tl": 56,
+  "dl": 126,
+  "words": 1162,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 41,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "P VISA  -\u00a0INTERNATIONAL CULTURAL EXCHANGE VISA"
+  ]
+ },
+ "https://www.ilindralawgroup.net/athletes-p-visa/": {
+  "title": "P Visa for Athletes & Entertainers | BBI Law Group",
+  "tl": 50,
+  "dl": 131,
+  "words": 1085,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 41,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "P VISA  -\u00a0ARTS AND ATHLETICS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/outstanding-worker-o-visa/": {
+  "title": "O-1 Visa Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 46,
+  "dl": 133,
+  "words": 1688,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "O VISA  -\u00a0EXTRAORDINARY WORKERS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/intra-company-l-visa/": {
+  "title": "L-1 Visa Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 46,
+  "dl": 130,
+  "words": 861,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "L VISA  -\u00a0INTRA COMPANY WORKERS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/foreign-media-i-visa/": {
+  "title": "I Visa for Foreign Media Representatives | BBI Law Group",
+  "tl": 56,
+  "dl": 132,
+  "words": 766,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "I VISA  -\u00a0FOREIGN MEDIA REPRESENTATIVE"
+  ]
+ },
+ "https://www.ilindralawgroup.net/temporary-workers-h1b-visa/": {
+  "title": "H-1B Visa Lawyer in Herndon, VA | BBI Law Group",
+  "tl": 47,
+  "dl": 129,
+  "words": 1366,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "H VISA  -\u00a0TEMPORARY ALIEN WORKERS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/foreign-officials-g-visa/": {
+  "title": "G Visa for International Organizations | BBI Law Group",
+  "tl": 54,
+  "dl": 117,
+  "words": 484,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "G VISA  -\u00a0FOREIGN GOVERNMENT OFFICIALS TO NTERNATIONAL ORGANIZATIONS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/traders-investors-e-visa/": {
+  "title": "E-1/E-2 Treaty Visa Lawyer, Herndon VA | BBI Law Group",
+  "tl": 54,
+  "dl": 140,
+  "words": 1654,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 41,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "E VISA  -\u00a0TRADERS INVESTORS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/crewmen-d-visa/": {
+  "title": "D Visa for Crewmembers | BBI Law Group",
+  "tl": 38,
+  "dl": 127,
+  "words": 712,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "D VISA  -\u00a0CREWMEN"
+  ]
+ },
+ "https://www.ilindralawgroup.net/aliens-transit-c-visa/": {
+  "title": "C Visa for Transit Through the U.S. | BBI Law Group",
+  "tl": 51,
+  "dl": 128,
+  "words": 643,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "C VISA  -\u00a0ALIEN IN TRANSIT"
+  ]
+ },
+ "https://www.ilindralawgroup.net/foreign-a-visas/": {
+  "title": "A Visa for Foreign Government Officials | BBI Law Group",
+  "tl": 55,
+  "dl": 133,
+  "words": 985,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 68,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "A VISA  -\u00a0FOREIGN GOVERNMENT OFFICALS"
+  ]
+ },
+ "https://www.ilindralawgroup.net/visitor-business-b-visa/": {
+  "title": "B-1/B-2 Visitor Visa Lawyer, Herndon VA | BBI Law Group",
+  "tl": 55,
+  "dl": 126,
+  "words": 556,
+  "h2": 1,
+  "faq": true,
+  "types": [],
+  "links": 41,
+  "ali": 0,
+  "imgs": 4,
+  "h2s": [
+   "B VISA  -\u00a0VISITOR VISAS FOR BUSSINESS &amp; PLEASURE"
+  ]
+ },
+ "https://www.ilindralawgroup.net/service-categories/immigrant-visa/": {
+  "title": "Immigrant Visa | BBI Law Group",
+  "tl": 30,
+  "dl": 149,
+  "words": 436,
+  "h2": 1,
+  "faq": true,
+  "types": [
+   "LegalService"
+  ],
+  "links": 49,
+  "ali": 0,
+  "imgs": 6,
+  "h2s": [
+   "Services Category: Immigrant Visa"
+  ]
+ },
+ "https://www.ilindralawgroup.net/service-categories/nonimmigrant-visa/": {
+  "title": "Nonimmigrant Visa | BBI Law Group",
+  "tl": 33,
+  "dl": 145,
+  "words": 887,
+  "h2": 2,
+  "faq": true,
+  "types": [
+   "LegalService"
+  ],
+  "links": 60,
+  "ali": 0,
+  "imgs": 12,
+  "h2s": [
+   "Services Category: Nonimmigrant Visa",
+   "Posts navigation"
+  ]
+ }
+}
